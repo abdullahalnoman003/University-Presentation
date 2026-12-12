@@ -19,6 +19,7 @@ Use the table below to open any presentation instantly.
 
 | Course Title | Presentation Link |
 |---|---|
+| Management and Information Systems | <a href="https://canva.link/bdhrztdleygcl74" target="_blank" rel="noopener noreferrer">Open</a> |
 | Machine Learning II | <a href="https://canva.link/okijbd0b9b0doum" target="_blank" rel="noopener noreferrer">Open</a> |
 | Machine Learning I | <a href="https://canva.link/c7o09tvbahes0h6" target="_blank" rel="noopener noreferrer">Open</a> |
 | Introduction to Data Science | <a href="https://canva.link/56jfepiuamcyspj" target="_blank" rel="noopener noreferrer">Open</a> |
